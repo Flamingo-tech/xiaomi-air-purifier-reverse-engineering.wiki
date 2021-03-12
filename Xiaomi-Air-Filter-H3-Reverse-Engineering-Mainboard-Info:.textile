@@ -1,5 +1,3 @@
-
-
 AC-M6-B01
 REV3-BDR
 Connector _pins:	Function
