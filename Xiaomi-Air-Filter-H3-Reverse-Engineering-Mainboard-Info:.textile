@@ -3,7 +3,7 @@
 
 AC-M6-B01
 REV3-BDR
-Connector _pins:	Function
+
 
 J1      ESP_PROG_HEADER
 -1      3V3
@@ -73,7 +73,6 @@ J12	DOOR_SWITCH
 
 
 IC’s Used:
-Connector _pins:	Function
 U3	Fremont   FT24C64A
 U4	Espressif ESP-WROOM-32D
 U5	ST STM32F412RET6
