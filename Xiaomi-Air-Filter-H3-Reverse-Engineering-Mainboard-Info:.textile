@@ -70,3 +70,11 @@ J11	SHT_20+BUTTON_HEADER
 J12	DOOR_SWITCH
 -1	BOT_DOOR
 -2	GND
+
+
+IC’s Used:
+Connector _pins:	Function
+U3	Fremont   FT24C64A
+U4	Espressif ESP-WROOM-32D
+U5	ST STM32F412RET6
+
