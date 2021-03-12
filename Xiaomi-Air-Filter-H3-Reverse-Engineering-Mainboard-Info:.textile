@@ -1,3 +1,6 @@
+!https://flamingo-tech.nl/wp-content/uploads/2021/03/20210312_165322-scaled.jpg(Xiaomi Air filter H3 mainboard)!
+!https://flamingo-tech.nl/wp-content/uploads/2021/03/20210312_165322_pin_numbers-scaled.jpg(Xiaomi Air filter H3 mainboard)!
+
 AC-M6-B01
 REV3-BDR
 Connector _pins:	Function
