@@ -50,7 +50,7 @@ J9	STM_PROGRAMMING_HEADER
 -3	SWDIO
 -4	CLK
 -5	SWO
--6	NC?
+-6	Can be used to connect to NRST se image below.
 
 J10	NFC_HEADER
 -1	SDA
@@ -77,3 +77,6 @@ U3	Fremont   FT24C64A
 U4	Espressif ESP-WROOM-32D
 U5	ST STM32F412RET6
 
+@tuxuser found out the NRST pin and used the following method to bring it out onto the board:
+
+!https://github.com/Koelie2/xiaomi-air-purifier-reverse-engineering/blob/main/images/nrst_bridge.jpg?raw=true(Solder bridge for NRST)!
